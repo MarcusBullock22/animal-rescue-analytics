@@ -1,0 +1,48 @@
+{
+  "Water rescue": {
+    "breed": {
+      "$in": [
+        "Labrador Retriever Mix",
+        "Chesapeake Bay Retriever",
+        "Newfoundland"
+      ]
+    },
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": {
+      "$lte": 156,
+      "$gte": 26
+    }
+  },
+  "Mountain or wilderness": {
+    "breed": {
+      "$in": [
+        "German Shepherd",
+        "Alaskan Malamute",
+        "Old English Sheepdog",
+        "Siberian Husky",
+        "Rottweiler"
+      ]
+    },
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": {
+      "$lte": 156,
+      "$gte": 26
+    }
+  },
+  "Disaster or tracking": {
+    "breed": {
+      "$in": [
+        "Doberman Pinscher",
+        "German Shepherd",
+        "Golden Retriever",
+        "Bloodhound",
+        "Rottweiler"
+      ]
+    },
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": {
+      "$lte": 300,
+      "$gte": 20
+    }
+  }
+}
