@@ -18,4 +18,10 @@ python app.py
 
 A read-only `MONGODB_URI` enables MongoDB. The optional `MONGODB_DATABASE` and `MONGODB_COLLECTION` settings default to `AAC` and `animals`. Each query projects four fields and returns up to 500 matches. Table filters operate within that result set.
 
-[Selection criteria](filters.json) · [Original coursework](https://github.com/MarcusBullock22/computer-science-coursework/tree/master/CS-340)
+[Selection criteria](shelter/filters.json) · [Original coursework](https://github.com/MarcusBullock22/computer-science-coursework/tree/master/CS-340)
+
+## Code organization
+
+The Dash layout lives in `app.py`. [Record selection](shelter/records.py) applies [specialty filters](shelter/filters.json) to MongoDB or the fictional sample. Branding lives in [assets](assets/).
+
+Run `python -m unittest discover` from the repository root for [offline tests](tests/).
